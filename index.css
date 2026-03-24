@@ -1,0 +1,30 @@
+body {
+    background-color: #17181a;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 50px;
+}
+
+ul {
+    list-style-position: inside;
+    padding: 0;
+}
+
+a {
+    color: #61dafb;
+}
+
+.btn {
+    background-color: #61dafb;
+    color: #282c34;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #eb0b0b;
+}
